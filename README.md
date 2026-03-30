@@ -246,16 +246,20 @@ predict_image(model, image_index=55, dataset=test_dataset)
 ### OUTPUT:
 
 ## Training Loss, Validation Loss Vs Iteration Plot
-<img width="721" height="710" alt="image" src="https://github.com/user-attachments/assets/37ba7691-de3b-4a69-bb52-2084622d2329" />
+<img width="911" height="685" alt="Screenshot 2026-03-30 211142" src="https://github.com/user-attachments/assets/f313eb7f-77a0-4160-bf84-0226b81a8845" />
+
 
 ## Confusion Matrix
-<img width="558" height="487" alt="image" src="https://github.com/user-attachments/assets/8ee1595b-3a9f-4f77-9322-d69ae7866ab7" />
+<img width="968" height="709" alt="Screenshot 2026-03-30 211158" src="https://github.com/user-attachments/assets/695f087e-2f56-42bc-87da-07abf9326fd8" />
+
 
 ## Classification Report
-<img width="475" height="205" alt="image" src="https://github.com/user-attachments/assets/2577a7a7-f5c3-4f50-943b-c2c7b58bec21" />
+<img width="711" height="273" alt="Screenshot 2026-03-30 211209" src="https://github.com/user-attachments/assets/babbc745-5ad8-4d6b-91f4-f52add9c6050" />
+
 
 ### New Sample Data Prediction
-<img width="427" height="388" alt="image" src="https://github.com/user-attachments/assets/58195b85-acba-408d-a8f3-bceb3b9c359f" />
+<img width="728" height="505" alt="Screenshot 2026-03-30 211224" src="https://github.com/user-attachments/assets/0127ec9b-a1fb-4c8d-acff-f9f22010e9e3" />
+
 
 ### Result:
 The image classification model using transfer learning with VGG19 architecture for the given dataset has been executed successfully.
